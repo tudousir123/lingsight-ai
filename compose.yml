@@ -1,7 +1,7 @@
 services:
 
   proxy:
-    image: traefik:v3.7
+    image: traefik:v3.8
     volumes:
       # Add Docker as a mounted volume, so that Traefik can read the labels of other services
       - /var/run/docker.sock:/var/run/docker.sock:ro
@@ -19,7 +19,7 @@ services:
 
   db:
     # MySQL 8.4, same major version as the local water_maze server
-    image: mysql:8.4
+    image: mysql:26.10
     healthcheck:
       # Verifies the app user and database are provisioned (first boot runs
       # the entrypoint init before these exist), not just that mysqld is up.
