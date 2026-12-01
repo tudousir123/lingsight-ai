@@ -4,7 +4,7 @@ services:
   # every lingsight container exited 255 while other projects' restart
   # policies brought them back. unless-stopped keeps the dev stack alive.
   proxy:
-    image: traefik:v3.7
+    image: traefik:v3.8
     restart: unless-stopped
     ports:
       - "80:80"
